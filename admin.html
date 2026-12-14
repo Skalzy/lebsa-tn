@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="robots" content="noindex"/>
+  <title>Admin — lebsa.tn</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@200;300;400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <nav>
+    <a href="/lebsa.tn" class="logo">lebsa.tn <span class="admin-badge">Admin</span></a>
+    <div class="admin-nav">
+      <a href="/lebsa.tn" class="back-link">View shop</a>
+      <button class="link-btn" id="logoutBtn" type="button" hidden>Log out</button>
+    </div>
+  </nav>
+
+  <main class="admin">
+
+    <!-- Login -->
+    <section class="login" id="loginView">
+      <span class="hero-tag">Admin area</span>
+      <h1>Log in</h1>
+      <form id="loginForm">
+        <div class="field">
+          <label for="adminPassword">Password</label>
+          <input id="adminPassword" type="password" autocomplete="current-password" required/>
+          <p class="field-error" id="loginError" aria-live="polite"></p>
+        </div>
+        <button class="btn-primary btn-block" type="submit">Log in</button>
+      </form>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashView" hidden>
+      <h1 class="admin-title">Dashboard</h1>
+
+      <div class="stats" id="stats"></div>
+      <p class="admin-msg" id="adminMsg" role="status" aria-live="polite"></p>
+
+      <div class="tabs" role="tablist">
+        <button class="tab" id="tabOrders" type="button" role="tab" aria-selected="true">Orders</button>
+        <button class="tab" id="tabProducts" type="button" role="tab" aria-selected="false">Products</button>
+      </div>
+
+      <div id="ordersPanel">
+        <div class="admin-toolbar">
+          <label for="statusFilter">Show</label>
+          <select id="statusFilter"></select>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Order</th><th>Date</th><th>Customer</th><th>Deliver to</th>
+                <th>Items</th><th>Total</th><th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="ordersBody"></tbody>
+          </table>
+        </div>
+        <p class="admin-empty" id="ordersEmpty" hidden>No orders yet.</p>
+      </div>
+
+      <div id="productsPanel" hidden>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>Product</th><th>Category</th><th>Price (DT)</th><th>Stock left, by size</th><th>Shown in shop</th><th></th></tr>
+            </thead>
+            <tbody id="productsBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

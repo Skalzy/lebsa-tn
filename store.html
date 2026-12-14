@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>lebsa.tn — Tunisian clothing store</title>
+  <meta name="description" content="lebsa.tn — hoodies, jackets, shoes and everyday essentials, delivered across Tunisia. Pay cash on delivery."/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@200;300;400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="announce">Delivery to all 24 governorates &nbsp;·&nbsp; Pay cash on delivery</div>
+
+  <nav>
+    <a href="/lebsa.tn" class="logo">lebsa.tn</a>
+    <ul class="nav-links">
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#about">About</a></li>
+      <li>
+        <button class="cart-btn" id="cartBtn" type="button" aria-label="Open your cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2.5 3.5h2.6l2.3 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.2L20.5 7.5H6"/>
+            <circle cx="9.5" cy="19.5" r="1.3"/>
+            <circle cx="17.5" cy="19.5" r="1.3"/>
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-text">
+      <span class="hero-tag">New Collection — 2026</span>
+      <h1>elbs<br/><em>aale 9aada</em></h1>
+      <p>Thoughtfully curated pieces for the modern wardrobe. Timeless, effortless, yours — delivered to your door anywhere in Tunisia.</p>
+      <a href="#shop" class="btn-primary">Shop the collection</a>
+    </div>
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1200&h=900&q=75" alt="Inside a clothing boutique with racks of clothes"/>
+    </div>
+  </section>
+
+  <section class="perks" aria-label="Why shop with us">
+    <div class="perk">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5h11v10h-11zM13.5 10h4l3 3v3.5h-7"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg>
+      <div>
+        <h3>Delivery across Tunisia</h3>
+        <p>From Bizerte to Tataouine — all 24 governorates.</p>
+      </div>
+    </div>
+    <div class="perk">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="1.5"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></svg>
+      <div>
+        <h3>Cash on delivery</h3>
+        <p>No card needed. You pay when your order arrives.</p>
+      </div>
+    </div>
+    <div class="perk">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <div>
+        <h3>We call to confirm</h3>
+        <p>Every order is confirmed by phone before it ships.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-header" id="shop">
+    <h2>The Collection</h2>
+    <span id="pieceCount"></span>
+  </div>
+
+  <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+
+  <div class="products-grid" id="productsGrid"></div>
+
+  <section class="about" id="about">
+    <div class="about-media">
+      <img src="https://images.unsplash.com/photo-1603400521630-9f2de124b33b?auto=format&fit=crop&w=900&h=1000&q=75" alt="Racks of neutral-toned clothes" loading="lazy"/>
+    </div>
+    <div class="about-text">
+      <span class="hero-tag">About us</span>
+      <h2>Lebsa means <em>outfit</em>.</h2>
+      <p>lebsa.tn is a Tunisian clothing store built around one idea: dressing well should be simple. We pick clean, easy-to-wear pieces — hoodies, jackets, shoes and everyday essentials — that work together and last.</p>
+      <p>Choose what you like, tell us where you are, and we bring it to you. No account, no card: you pay when your order is in your hands.</p>
+      <a href="#shop" class="btn-outline">Browse the collection</a>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/lebsa.tn" class="logo">lebsa.tn</a>
+    <ul class="footer-links">
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+    <p>© 2026 lebsa.tn. All rights reserved.</p>
+  </footer>
+
+  <!-- CART -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-label="Your cart" aria-hidden="true">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="cart-close" id="cartClose" type="button" aria-label="Close cart">×</button>
+    </div>
+
+    <div class="cart-empty" id="cartEmpty">
+      <div class="mark">✦</div>
+      <p>Your cart is empty.</p>
+      <button class="btn-outline" id="cartKeepShopping" type="button">Keep shopping</button>
+    </div>
+
+    <ul class="cart-list" id="cartList"></ul>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <span id="cartSubtotal"></span>
+      </div>
+      <p class="cart-note" id="cartNote"></p>
+      <a class="btn-primary btn-block" id="checkoutLink" href="checkout.html">Go to the checkout</a>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="products.js"></script>
+  <script src="cart.js"></script>
+  <script src="store.js"></script>
+</body>
+</html>

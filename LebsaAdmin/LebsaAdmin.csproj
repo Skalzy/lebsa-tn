@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The console back-office tool. It uses the same shared library (Lebsa.Core) as the website. -->
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>LebsaAdmin</RootNamespace>
+    <AssemblyName>LebsaAdmin</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Lebsa.Core\Lebsa.Core.csproj" />
+  </ItemGroup>
+
+</Project>

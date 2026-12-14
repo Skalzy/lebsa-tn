@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# The database is created from schema.sql + seed.sql on first run.
+# Never commit it: it holds real customers' names, phones and addresses.
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# OS files
+Thumbs.db
+.DS_Store

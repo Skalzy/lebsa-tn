@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout — lebsa.tn</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@200;300;400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <nav>
+    <a href="/lebsa.tn" class="logo">lebsa.tn</a>
+    <a href="/lebsa.tn#shop" class="back-link">← Continue shopping</a>
+  </nav>
+
+  <main class="checkout">
+
+    <!-- Form + order summary -->
+    <div class="checkout-grid" id="checkoutView" hidden>
+      <form id="checkoutForm" class="checkout-form" novalidate>
+        <span class="hero-tag">Checkout</span>
+        <h1>Delivery details</h1>
+        <p class="checkout-lead">Tell us where to bring your order. We'll call you to confirm it, and you pay cash when it arrives.</p>
+
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="First and last name"/>
+          <p class="field-error" id="fullNameError" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <div class="phone-input">
+            <span>+216</span>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="20 123 456"/>
+          </div>
+          <p class="field-error" id="phoneError" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="address">Address — where you live</label>
+          <input id="address" name="address" type="text" autocomplete="street-address" placeholder="Street, building, apartment…"/>
+          <p class="field-error" id="addressError" aria-live="polite"></p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="governorate">Governorate</label>
+            <select id="governorate" name="governorate" autocomplete="address-level1">
+              <option value="">Choose your governorate</option>
+            </select>
+            <p class="field-error" id="governorateError" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="city">City / Delegation</label>
+            <input id="city" name="city" type="text" autocomplete="address-level2" placeholder="e.g. La Marsa"/>
+            <p class="field-error" id="cityError" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="field field-short">
+          <label for="postalCode">Postal code</label>
+          <input id="postalCode" name="postalCode" type="text" inputmode="numeric" maxlength="4" autocomplete="postal-code" placeholder="e.g. 2070"/>
+          <p class="field-error" id="postalCodeError" aria-live="polite"></p>
+        </div>
+
+        <p class="form-error" id="formError" role="alert"></p>
+        <button class="btn-primary btn-block" type="submit">Confirm order</button>
+        <p class="checkout-small">Payment: cash on delivery.</p>
+      </form>
+
+      <aside class="summary" aria-label="Order summary">
+        <h2>Your order</h2>
+        <ul class="summary-list" id="summaryList"></ul>
+        <div class="summary-rows">
+          <div class="summary-row"><span>Subtotal</span><span id="sumSubtotal"></span></div>
+          <div class="summary-row"><span>Delivery</span><span id="sumDelivery"></span></div>
+          <div class="summary-row summary-total"><span>Total</span><span id="sumTotal"></span></div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Nothing in the cart -->
+    <div class="checkout-message" id="emptyView" hidden>
+      <div class="mark">✦</div>
+      <h1>Your cart is empty</h1>
+      <p>Add a few pieces to your cart first, then come back to check out.</p>
+      <a href="/lebsa.tn#shop" class="btn-primary">Back to the shop</a>
+    </div>
+
+    <!-- Order placed -->
+    <div class="checkout-message" id="successView" hidden>
+      <div class="mark">✦</div>
+      <h1>Order received</h1>
+      <p id="successText"></p>
+      <dl class="receipt" id="receipt"></dl>
+      <a href="/lebsa.tn#ordered" class="btn-primary">Continue shopping</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <a href="/lebsa.tn" class="logo">lebsa.tn</a>
+    <p>© 2026 lebsa.tn. All rights reserved.</p>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="cart.js"></script>
+  <script src="checkout.js"></script>
+</body>
+</html>
